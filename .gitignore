@@ -1,4 +1,5 @@
-/samples
 /docs
 CLAUDE.md
 /__pycache__
+/slovak_samples
+/logs
