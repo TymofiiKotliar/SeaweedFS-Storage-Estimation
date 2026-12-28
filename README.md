@@ -1,0 +1,2 @@
+# Estimation of required storage space
+This is are scripts that are used to estimate the amount of space required on database (SeaweedFS) to store all publically available court decisions in PDF format from Slovakia and Czechia.
